@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>RTU Estudijas — Auto English</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div class="brand">
+        <span class="badge-icon" aria-hidden="true">EN</span>
+        <div>
+          <h1 class="title">RTU Estudijas</h1>
+          <p class="subtitle">Automatic English language</p>
+        </div>
+      </div>
+      <span id="status-badge" class="status-pill status-active">Active</span>
+    </header>
+
+    <section class="card">
+      <label class="toggle-row" for="enabled-toggle">
+        <span class="toggle-label">
+          <strong>Switch to English</strong>
+          <small>Applies on estudijas.rtu.lv</small>
+        </span>
+        <span class="switch">
+          <input id="enabled-toggle" type="checkbox" checked>
+          <span class="slider"></span>
+        </span>
+      </label>
+    </section>
+
+    <p class="hint">
+      If you manually switch back to Latvian using the <strong>Valoda</strong> menu, your choice is respected for the current tab.
+    </p>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>
