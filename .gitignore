@@ -1,4 +1,6 @@
 dist/
 *.zip
+store-assets/
+EDGE_ADDONS.md
 .DS_Store
 Thumbs.db
