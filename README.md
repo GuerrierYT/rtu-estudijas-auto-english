@@ -6,16 +6,23 @@ No more clicking the **Valoda** menu every time you sign in!
 
 ---
 
-## Installation (Chrome / Edge / Brave)
+## Installation
+
+### Microsoft Edge (Recommended — 1-click install)
+
+- **[Install from Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/rtu-estudijas-%E2%80%94-auto-engl/pgbbccdmphlmfgldkcggambbclpdmefg)** — no Developer mode required, automatic updates included.
+
+### Google Chrome / Brave (Manual install from GitHub Release)
+
+*(If you use Microsoft Edge, use the 1-click store link above instead.)*
 
 1. Open the **Releases** section on the right side of this GitHub repository and download **`rtu-estudijas-auto-english-v1.0.0.zip`**.
 2. **Extract (unzip)** the downloaded archive into a **permanent folder** on your computer (for example inside `Documents/rtu-estudijas-auto-english`).
    > **Important:** Do not delete or move this folder afterward — your browser loads the extension directly from it.
 3. Open your browser's extensions page:
    - **Chrome:** `chrome://extensions`
-   - **Edge:** `edge://extensions`
    - **Brave:** `brave://extensions`
-4. Turn on **Developer mode** (toggle in the top-right corner on Chrome/Brave, or on the left sidebar on Edge).
+4. Turn on **Developer mode** (toggle in the top-right corner).
 5. Click **Load unpacked** and select the extracted folder (the one that directly contains `manifest.json`).
 6. Visit [https://estudijas.rtu.lv/](https://estudijas.rtu.lv/) and sign in — the interface will automatically switch to English.
 
@@ -34,7 +41,7 @@ No more clicking the **Valoda** menu every time you sign in!
 
 - **Scoped to one site:** Only runs on `https://estudijas.rtu.lv/*`.
 - **Minimal permission:** Uses only the `storage` permission to remember whether the extension is enabled or disabled.
-- **Zero tracking:** Collects no personal data, sends no analytics, and makes no external network requests.
+- **Zero tracking:** Collects no personal data, sends no analytics, and makes no external network requests. See the full [Privacy Policy](PRIVACY.md).
 
 ---
 
